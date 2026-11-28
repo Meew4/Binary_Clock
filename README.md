@@ -31,3 +31,5 @@ The clock is driven by a quartz crystal for accurate timekeeping. It can be set 
 - Designing a PCB from schematic to finished board (KiCad)
 - Soldering and hardware prototyping
 - Programming a microcontroller for physical device
+
+- [ ] 
