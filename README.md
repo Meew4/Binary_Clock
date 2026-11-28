@@ -17,9 +17,9 @@ The binary clock is built on a custom made PCB. The time is displayed in binary 
 
 | Folder   | Description                            |
 | -------- | -------------------------------------- |
-| [kiCad](\kiCad) | KiCad project (schematic + PCB layout) |
-| [src](\src)   | Microcontroller code                   |
-| [other](\other) | Photos, schematics, notes              |
+| [kiCad](kiCad/) | KiCad project (schematic + PCB layout) |
+| [src](src/)   | Microcontroller code                   |
+| [other](other/) | Photos, schematics, notes              |
 
 ## How it works
 
